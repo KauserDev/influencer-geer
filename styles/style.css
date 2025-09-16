@@ -1,0 +1,352 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.work-sans-font {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* sheard style */
+
+.display{
+    display: flex;
+    
+}
+
+.dark2-color{
+    color: #666666;
+}
+.white{
+    color: white;
+}
+.btn-primary{
+    background-color: #ff0055;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 15px;
+}
+
+
+/* Navber style */
+
+.nav-logo{
+    font-size: 1rem;
+    font-weight: bold;
+}
+.navber{
+    margin: 0px 70px 0px 70px ;
+    padding: 10px 15px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-ul{
+    justify-content: space-around;
+    align-items: center;
+}
+.nav-ul-item li{
+    list-style: none;
+    margin-right: 30px;
+}
+.nav-ul-item li a{
+     text-decoration: none;
+     font-size: 0.80rem;
+     font-weight: bold;
+
+}
+
+/*header banner er style*/
+
+.header{
+    margin: 40px 100px 0px 70px ;
+    padding: 10px 15px;
+    justify-content: space-between;
+    align-items: center;
+    background-image: url('../images/Circle\ design.svg');
+    background-position: right;
+    background-size: 440px 414px;
+    background-repeat: no-repeat;
+
+}
+
+.header-write-t{
+      font-size: 2.5rem;
+      font-weight: bold;
+}
+.header-write-des{
+      font-size: 0.8rem;
+      font-weight: normal;
+}
+
+.header-image > img{
+    width: 400px;
+    height: 390px;
+
+}
+
+
+/* sponsor style */
+
+.logo-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  margin-top: 100px;
+}
+
+.logo-gallery img {
+  max-width: 120px;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.logo-gallery img:hover {
+  transform: scale(1.1);
+}
+     
+/* footer style */
+
+footer{
+    background-color: #02001b;
+    margin-top: 80px;
+
+}
+.foot-titel{
+    text-align: center;
+    padding-top:20px ;
+    margin-bottom: 5px;
+}
+
+.foot-titel1{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.foot-titel2  .foot-titel3{
+    font-size: 8px;
+    font-weight: normal;
+}
+
+.svg-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.svg-icon > .icon-img{
+     width: 30px;
+     height: 30px;
+     filter: invert(100%);
+     padding-bottom: 30px;
+     padding-top: 20px;
+     
+}
+
+/* Featured style */
+
+.Featured{
+    justify-content: center;
+    align-items: center;
+    margin: 120px 90px 50px 90px;
+    padding: 10px 15px;
+    gap: 40px;
+}
+.Featured-img > img{
+     width: 390px;
+     height: 250px;
+}
+
+.Featured-write-t{
+     font-size: 23px;
+     font-weight: bold;
+}
+.Featured-write-des{
+     font-size: 12px;
+     font-weight: normal;
+
+}
+
+
+/* Collection Products style */
+
+.Popular-head{
+      text-align: center;
+      font-size: 2rem;
+      font-weight: bold;
+      margin-top: 100px;
+      margin-bottom: 25px;
+}
+
+.Popular-box{
+     display: grid;
+     grid-template-columns: repeat(3,1fr);
+     gap: 15px;
+     margin: 20px 200px 50px 230px;
+}
+
+.Popular-box-item{
+     width: 230px;
+     height: 300px;
+     border-radius: 10px;
+     box-shadow: 0 1px 2px 1px rgb(194, 194, 194);
+     padding: 15px;
+
+}
+
+.Popular-box-item > img{
+      width: 230px;
+      height: 160px;
+}
+
+@media screen and (max-width: 595px) {
+      
+       .nav-ul-item{
+          flex-direction: column;
+       }
+       .navber{
+          flex-direction: column;
+          margin: 0 auto;
+       }
+       .nav-ul-item li{
+          margin-bottom: 7px;
+       }
+       .header{
+            display: flex;
+            flex-direction: column;
+            background-position: top;
+            background-size: 257px;
+            margin: 0 auto;
+       }
+
+       .header-write{
+          text-align: center;
+          margin:  0px auto;
+          font-size: 1rem;
+          font-weight: bold;
+       }
+       .header-image{
+          order: -1;
+          padding-top: 50px;
+       }
+       .header-image > img{
+          width: 202px;
+          height: 190px;
+       }
+       .logo-gallery img {
+           max-width: 60px;
+    
+       }
+        .logo-gallery{
+            margin-bottom: 70px;
+        }
+
+       .Featured{
+            display: flex;
+            flex-direction: column;
+            margin: 0 auto;
+       }
+       .Featured-write{
+          order: -1;
+          text-align: center;
+          margin-top: 40px;
+       }
+       .Featured-img > img{
+           width: 100%;
+           
+       }
+
+       footer{
+         margin: 50px auto;
+       }
+
+
+       .Popular-head{
+           text-align: center;
+           font-size: 1.5rem;
+           font-weight: bold;
+           margin: 20px auto;
+       }
+
+      .Popular-box{
+         display: grid;
+         grid-template-columns: repeat(1,1fr);
+         margin: 0 auto;
+      }
+      .Popular-box-item{
+          margin: 0 auto;
+      }
+        
+}
+
+
+@media screen and (min-width: 595px) and (max-width: 1024px) {
+      
+       .navber{
+          flex-wrap: wrap-reverse;
+          margin: 0 20px;
+       }
+       .header{
+          margin: 0 20px;
+          background-position: right;
+          background-size: 327px;
+       }
+       
+       .header-image > img{
+          width: 300px;
+          height: 290px;
+       }
+
+       .logo-gallery{
+            margin: 20px 50px;
+       }
+       .logo-gallery img {
+           max-width: 70px;
+      }
+      
+
+      .Featured{
+            display: flex;
+            flex-direction: column;
+            margin: 0 auto;
+       }
+       .Featured-write{
+          order: -1;
+          text-align: center;
+          margin-top: 40px;
+       }
+       .Featured-write-des{
+           margin: 0px 100px;
+       }
+       .Featured-img > img{
+           width: 100%;
+           
+       }
+
+       .btn-primary{
+          margin-top: 20px;
+       }
+       
+       .Popular-head{
+           text-align: center;
+           font-size: 1.8rem;
+           font-weight: bold;
+           margin: 20px auto;
+           margin-top: 40px;
+       }
+
+      .Popular-box{
+         display: grid;
+         grid-template-columns: repeat(2,1fr);
+         margin: 0 110px;
+      }
+      .Popular-box-item{
+          margin: 0 auto;
+      }
+
+    }
